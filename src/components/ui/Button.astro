@@ -1,0 +1,50 @@
+---
+/**
+ * Componente Button reutilizable
+ * Implementa variantes y estados para botones
+ */
+interface Props {
+    href: string;
+    variant?: "primary" | "secondary" | "outline";
+    size?: "sm" | "md" | "lg";
+    className?: string;
+    hasIcon?: boolean;
+}
+
+const {
+    href,
+    variant = "primary",
+    size = "md",
+    className = "",
+    hasIcon = false,
+} = Astro.props;
+
+// Mapa de estilos para variantes de botones
+const variantStyles = {
+    primary: "bg-blue-600 text-white hover:bg-blue-700 focus:ring-blue-500",
+    secondary:
+        "bg-gray-200 text-gray-800 hover:bg-gray-300 dark:bg-gray-700 dark:text-gray-200 dark:hover:bg-gray-600",
+    outline:
+        "border border-gray-300 dark:border-gray-600 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800",
+};
+
+// Mapa de estilos para tamaños
+const sizeStyles = {
+    sm: "px-3 py-2 text-base",
+    md: "px-5 py-3 text-lg",
+    lg: "px-7 py-4 text-xl",
+};
+
+// Combinar clases según propiedades
+const buttonClasses = [
+    "inline-flex items-center gap-2 rounded-lg transition-all focus:ring-2 focus:ring-offset-2",
+    variantStyles[variant],
+    sizeStyles[size],
+    hasIcon ? "group" : "",
+    className,
+].join(" ");
+---
+
+<a href={href} class={buttonClasses}>
+    <slot />
+</a>

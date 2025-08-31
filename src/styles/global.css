@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+
+@theme {
+    --color-base: #76c2ba;
+    --color-base-dark: #4a9b8c;
+    --color-contrast: #f8d152;
+    --color-contrast-dark: #f0811b;
+}
+
+.button-contact {
+    @apply border-2 border-white bg-base text-white hover:border-base px-4 py-2 rounded-md transition-colors duration-300 ease-in-out text-sm font-bold;
+}

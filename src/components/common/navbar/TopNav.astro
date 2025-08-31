@@ -1,0 +1,25 @@
+---
+import NavLogo from "./NavLogo.astro";
+import NavInfo from "./NavInfo.astro";
+import ContactButton from "./ContactButton.astro";
+---
+
+<div class="hidden lg:block py-5">
+    <div class="mx-auto md:justify-between items-center">
+        <!-- <div class="flex flex-row justify-between items-center">
+            <NavLogo />
+
+            <div class="md:hidden">
+                <ContactButton />
+            </div>
+        </div> -->
+
+        <!-- Información de contacto en desktop -->
+        <NavInfo />
+
+        <!-- Botón de contacto en desktop -->
+        <!-- <div class="hidden md:block">
+            <ContactButton />
+        </div> -->
+    </div>
+</div>

@@ -1,0 +1,69 @@
+---
+/**
+ * Componente HeroSection para la sección principal de la página
+ * Implementa un diseño responsive y optimización de imagen
+ */
+import { Image } from "astro:assets";
+import Button from "../ui/Button.astro";
+import type { HeroProps } from "../../interfaces";
+import dogImage from "../../assets/astro.svg";
+
+interface Props extends HeroProps {
+    primaryCtaUrl?: string;
+    secondaryCtaUrl?: string;
+}
+
+const {
+    title = "Dog Days Web",
+    description = "Tu portal canino favorito",
+    primaryCta = "Ver servicios",
+    primaryCtaUrl = "/servicios",
+    secondaryCta = "Contactar",
+    secondaryCtaUrl = "/contacto",
+} = Astro.props;
+---
+
+<div class="flex flex-col md:flex-row items-center gap-8">
+    <div class="md:w-1/2 space-y-4">
+        <h1
+            class="text-5xl md:text-6xl font-bold text-gray-900 dark:text-white"
+        >
+            {title}
+        </h1>
+        <p class="text-2xl text-gray-700 dark:text-gray-300">
+            {description}
+        </p>
+        <div class="flex flex-wrap gap-4 pt-6">
+            <Button href={primaryCtaUrl} variant="primary" hasIcon={true}>
+                {primaryCta}
+                <svg
+                    class="w-4 h-4 transition-transform group-hover:translate-x-1"
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                >
+                    <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M9 5l7 7-7 7"></path>
+                </svg>
+            </Button>
+
+            <Button href={secondaryCtaUrl} variant="outline">
+                {secondaryCta}
+            </Button>
+        </div>
+    </div>
+    <div class="md:w-1/2">
+        <Image
+            src={dogImage}
+            alt="Dog Days Logo"
+            width={400}
+            height={400}
+            class="w-full max-w-md mx-auto"
+            loading="eager"
+        />
+    </div>
+</div>

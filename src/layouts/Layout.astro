@@ -1,0 +1,31 @@
+---
+import "../styles/global.css";
+import Navbar from "../components/common/Navbar.astro";
+import WhatsAppButton from "../components/common/WhatsAppButton.astro";
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="generator" content={Astro.generator} />
+		<title>Astro Basics</title>
+		<link
+			rel="stylesheet"
+			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+		/>
+	</head>
+	<body class="w-full h-full m-0">
+		<Navbar />
+		<main>
+			<slot />
+		</main>
+		<WhatsAppButton
+			phoneNumber="+5215555555555"
+			horaInicio={12}
+			horaFin={18}
+		/>
+	</body>
+</html>

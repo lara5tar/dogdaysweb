@@ -1,0 +1,33 @@
+---
+import { topNavLinks } from "../../../data/navigation";
+---
+
+<div
+    class="hidden md:flex md:flex-wrap justify-center items-center gap-6 md:gap-x-30 text-base flex-1 mx-10"
+>
+    {
+        topNavLinks.map((link) => (
+            <a
+                href={link.url}
+                class={`flex flex-col items-center text-gray-700 ${link.isButton ? "hover:text-base transition-colors info-link" : ""}`}
+            >
+                <span
+                    class={`text-xs uppercase tracking-wide text-gray-500 mb-1 `}
+                >
+                    {link.title}
+                </span>
+                <div class="flex items-center">
+                    <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        class="h-4 w-4 mr-1 flex-shrink-0"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="currentColor"
+                        set:html={link.icon}
+                    />
+                    <span class="truncate">{link.text}</span>
+                </div>
+            </a>
+        ))
+    }
+</div>
