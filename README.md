@@ -1,10 +1,14 @@
 # Dogdays
 
-Laboratorio web desarrollado con Astro para practicar construccion de sitios, componentes y estructura de proyecto frontend.
+Prototipo web desarrollado con Astro a partir de una idea pensada para lanzarse al publico o convertirse en producto.
 
 ## Objetivo
 
-Explorar el desarrollo de una experiencia web usando Astro, organizando paginas, estilos y recursos visuales dentro de un proyecto moderno.
+Explorar la construccion de una experiencia web con enfoque de producto, trabajando estructura, contenido, interfaz y presentacion para una posible publicacion o comercializacion.
+
+## Categoria
+
+`lab-` - idea en exploracion, prototipo funcional o proyecto que se evaluo para lanzar, vender o convertir en producto, pero que no necesariamente llego a concretarse.
 
 ## Tecnologias
 
@@ -15,10 +19,10 @@ Explorar el desarrollo de una experiencia web usando Astro, organizando paginas,
 
 ## Enfoque del proyecto
 
-- Practica de estructura frontend
-- Construccion de paginas web
-- Organizacion de componentes y recursos
-- Experimentacion visual y tecnica
+- Prototipado de una idea con potencial publico o comercial
+- Construccion de sitio web con estructura frontend moderna
+- Exploracion de identidad, contenido e interfaz
+- Evaluacion tecnica antes de una posible version formal
 
 ## Comandos basicos
 
@@ -30,4 +34,4 @@ npm run build
 
 ## Estado
 
-Proyecto de laboratorio para aprendizaje y experimentacion frontend.
+Proyecto no concretado como lanzamiento final, conservado como evidencia de exploracion de producto y desarrollo frontend.
